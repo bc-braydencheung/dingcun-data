@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T17:40:42+08:00",
+ "generated_at": "2026-12-02T00:14:05+08:00",
  "offers": 1404,
  "ok": 22,
  "stale": 1,
@@ -13,7 +13,7 @@
    "bank_id": "fubon",
    "status": "stale",
    "last_ok": "2026-12-01T12:40:44+08:00",
-   "error": "只抽到 4 條（上次 64 條），當網頁未載完"
+   "error": "0 offers parsed"
   }
  ]
 }
