@@ -1,12 +1,19 @@
 {
- "generated_at": "2026-12-11T10:44:36+08:00",
+ "generated_at": "2026-12-11T12:40:40+08:00",
  "offers": 1408,
- "ok": 23,
- "stale": 0,
+ "ok": 22,
+ "stale": 1,
  "error": 0,
  "headline": 0,
  "unsupported": 2,
- "hibor_date": "2026-12-10",
+ "hibor_date": "2026-12-11",
  "alerts": [],
- "problems": []
+ "problems": [
+  {
+   "bank_id": "publicbank",
+   "status": "stale",
+   "last_ok": "2026-12-11T10:44:36+08:00",
+   "error": "fetch: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.publicbank.com.hk/tc/usefultools/rates/dep"
+  }
+ ]
 }
