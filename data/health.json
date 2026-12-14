@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T03:30:37+08:00",
+ "generated_at": "2026-12-14T08:40:44+08:00",
  "offers": 1408,
- "ok": 21,
- "stale": 2,
+ "ok": 22,
+ "stale": 1,
  "error": 0,
  "headline": 0,
  "unsupported": 2,
@@ -14,12 +14,6 @@
    "status": "stale",
    "last_ok": "2026-12-11T10:44:36+08:00",
    "error": "fetch: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.publicbank.com.hk/tc/usefultools/rates/dep"
-  },
-  {
-   "bank_id": "ocbc",
-   "status": "stale",
-   "last_ok": "2026-12-13T21:34:23+08:00",
-   "error": "fetch: HTTPError: 403 Client Error: Forbidden for url: https://www.ocbc.com.hk/iwov-resources/hk/ocbc/personal/pdf/HKD.pdf"
   }
  ]
 }
