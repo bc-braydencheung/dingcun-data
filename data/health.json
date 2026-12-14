@@ -1,13 +1,15 @@
 {
- "generated_at": "2026-12-14T09:06:42+08:00",
+ "generated_at": "2026-12-14T12:41:09+08:00",
  "offers": 1407,
  "ok": 21,
  "stale": 2,
  "error": 0,
  "headline": 0,
  "unsupported": 2,
- "hibor_date": "2026-12-11",
- "alerts": [],
+ "hibor_date": "2026-12-14",
+ "alerts": [
+  "publicbank 2026-12-11 之後冇抓到（fetch: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.publicbank.com.hk/tc/usefultools/rates/dep）"
+ ],
  "problems": [
   {
    "bank_id": "publicbank",
@@ -16,9 +18,9 @@
    "error": "fetch: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.publicbank.com.hk/tc/usefultools/rates/dep"
   },
   {
-   "bank_id": "icbcasia",
+   "bank_id": "ocbc",
    "status": "stale",
-   "last_ok": "2026-12-14T08:40:44+08:00",
+   "last_ok": "2026-12-14T09:06:42+08:00",
    "error": "0 offers parsed"
   }
  ]
