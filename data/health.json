@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T12:41:13+08:00",
+ "generated_at": "2026-12-16T17:40:59+08:00",
  "offers": 1405,
  "ok": 21,
  "stale": 2,
@@ -10,16 +10,16 @@
  "alerts": [],
  "problems": [
   {
-   "bank_id": "icbcasia",
-   "status": "stale",
-   "last_ok": "2026-12-16T12:24:55+08:00",
-   "error": "0 offers parsed"
-  },
-  {
    "bank_id": "ocbc",
    "status": "stale",
    "last_ok": "2026-12-14T09:06:42+08:00",
    "error": "0 offers parsed"
+  },
+  {
+   "bank_id": "livi",
+   "status": "stale",
+   "last_ok": "2026-12-16T12:41:13+08:00",
+   "error": "fetch: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.livibank.com/zh_HK/features/livisave.html\""
   }
  ]
 }
