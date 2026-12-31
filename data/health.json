@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T20:43:30+08:00",
- "offers": 1409,
+ "generated_at": "2027-01-01T01:21:36+08:00",
+ "offers": 1357,
  "ok": 21,
  "stale": 2,
  "error": 0,
@@ -12,10 +12,10 @@
  ],
  "problems": [
   {
-   "bank_id": "dbs",
+   "bank_id": "publicbank",
    "status": "stale",
-   "last_ok": "2026-12-30T08:40:59+08:00",
-   "error": "0 offers parsed"
+   "last_ok": "2026-12-31T20:43:30+08:00",
+   "error": "fetch: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.publicbank.com.hk/tc/usefultools/rates/dep"
   },
   {
    "bank_id": "ocbc",
